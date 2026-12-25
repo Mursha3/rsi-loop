@@ -1,0 +1,5 @@
+{"run": "001", "n": 393216, "score": 0.9628401446464824, "seconds": 700.5, "card": "1x T4", "solver": "versions/ac2/long_001.py"}
+{"run": "002", "n": 1966080, "score": 0.9630577864082027, "seconds": 900.5, "card": "1x T4", "solver": "versions/ac2/long_002.py"}
+{"run": "003", "n": 1966080, "score": 0.9636981405009318, "seconds": 562.7, "card": "1x T4", "solver": "versions/ac2/long_003.py"}
+{"run": "004", "n": 1966080, "score": 0.9645433510047626, "seconds": 1000.2, "card": "1x T4", "solver": "versions/ac2/long_004.py"}
+{"run": "005", "n": 1966080, "score": 0.9669047423396219, "seconds": 1800.1, "card": "1x T4", "solver": "versions/ac2/long_005.py"}
